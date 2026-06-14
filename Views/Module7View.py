@@ -1,9 +1,6 @@
 import sys
-from pathlib import Path
 from tkinter import BOTH, END, Tk, Toplevel, messagebox
 from tkinter import ttk
-
-sys.path.append(str(Path(__file__).resolve().parents[1]))
 
 from Controllers.CarController import CarController as Controller
 
